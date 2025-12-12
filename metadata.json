@@ -1,0 +1,5 @@
+{
+  "name": "WAGenius SaaS",
+  "description": "A SaaS platform landing page and dashboard for WhatsApp AI Assistants powered by Gemini, n8n, and PostgreSQL.",
+  "requestFramePermissions": []
+}
